@@ -52,11 +52,11 @@ Away from work, I like to cook (hopefully not burning anything while staring at 
 <div class="edu-timeline">
   <div class="edu-item edu-current">
     <div class="edu-degree">Ph.D. in Biostatistics</div>
-    <div class="edu-school">University of Washington · <span class="edu-year">September 2026 — May 2030</span></div>
+    <div class="edu-school">University of Washington · <span class="edu-year">September 2026 — May 2031</span></div>
   </div>
   <div class="edu-item">
     <div class="edu-degree">M.S. in Statistics</div>
-    <div class="edu-school">University of New Mexico · <span class="edu-year">Jan 2024 — May 2026</span></div>
+    <div class="edu-school">University of New Mexico · <span class="edu-year">Jan 2024 — July 2026</span></div>
   </div>
   <div class="edu-item">
     <div class="edu-degree">B.Sc. in Actuarial Science</div>
