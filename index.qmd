@@ -15,7 +15,7 @@ about:
       href: mailto:kubuafor@uw.edu
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/emmanuel-kubuafor-gstat-93b355263/
+      href: https://www.linkedin.com/in/emmanuel-kubuafor-93b355263/
       target: _blank
     - text: "{{< fa brands r-project >}} RPubs"
       href: https://rpubs.com/Emmanuel_Kubuafor
