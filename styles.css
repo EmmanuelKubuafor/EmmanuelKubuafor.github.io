@@ -1,65 +1,137 @@
+
 /* =========================================================
-   University of Washington brand theme (light / default)
-   Husky Purple #4B2E83  |  Husky Gold #B7A57A  |  Metallic Gold #85754D
+   Wakefield / MkDocs Material look
+   Indigo — shared light/dark
    ========================================================= */
 
-:root {
-  --uw-purple: #4B2E83;
-  --uw-purple-light: #6a4ba8;
-  --uw-gold: #B7A57A;
-  --uw-metallic-gold: #85754D;
-  --uw-ink: #2b2b2b;
 
-  /* Override Bootstrap/cosmo body text so prose is dark, not faded gray */
-  --bs-body-color: #2b2b2b;
-  --bs-body-color-rgb: 43, 43, 43;
-  --bs-emphasis-color: #1a1a1a;
-  --bs-secondary-color: rgba(43, 43, 43, 0.85);
+/* =========================================================
+   1. HOME HERO
+   ========================================================= */
+
+.wake-home {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  margin: 1.5rem 0 2.5rem;
+  flex-wrap: wrap;
 }
 
-body { color: var(--uw-ink); font-size: 1.02rem; line-height: 1.6; }
-
-/* Force readable dark text on all prose (cosmo dims it by default) */
-body,
-p, li, span, td, th, dd, dt,
-.about-entity, .about-entity p,
-.quarto-about-trestles .about-entity,
-.about-contents, .about-contents p,
-figcaption, .figure-caption,
-.lead, blockquote {
-  color: var(--uw-ink);
+.wake-photo {
+  width: 220px;
+  height: 275px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
 }
-.text-muted, .navbar-text { color: #5a5566 !important; }
 
-/* Links keep brand color (override the rule above) */
-a { color: var(--uw-purple); text-decoration: none; }
-a:hover, a:focus { color: var(--uw-metallic-gold); text-decoration: underline; }
+.wake-text {
+  flex: 1;
+  min-width: 300px;
+}
 
-h1, h4 { color: var(--uw-purple); font-weight: 700; }
-h1 { letter-spacing: -0.01em; }
-h2, h3 {
-  color: var(--uw-purple);
+.wake-name {
+  font-size: 2.3rem;
   font-weight: 700;
-  border-bottom: 2px solid var(--uw-gold);
-  padding-bottom: 0.3rem;
-  margin-top: 1.8em;
+  color: var(--ink, #1f2430);
+  margin: 0 0 1rem;
+  letter-spacing: -0.01em;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.15;
+  text-align: left;
+  padding-left: 2.5rem;
 }
 
-.navbar { box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); }
-.navbar .navbar-brand { font-weight: 700; letter-spacing: 0.01em; }
-.navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--uw-gold) !important; }
-.navbar .dropdown-menu { border-top: 3px solid var(--uw-gold); }
-.navbar .dropdown-item:hover { background-color: rgba(75, 46, 131, 0.08); color: var(--uw-purple); }
+.wake-affil {
+  font-size: 1.05rem;
+  color: var(--ink, #1f2430);
+  margin: 0 0 0.5rem;
+  font-weight: 500;
+}
+
+.wake-affil strong {
+  font-weight: 700;
+}
+
+.wake-findme {
+  font-size: 1.05rem;
+  color: var(--ink, #1f2430);
+  margin: 0;
+  font-weight: 500;
+}
+
+.wake-findme strong {
+  font-weight: 700;
+}
+
+.wake-home a {
+  color: var(--indigo, #1b2a4a);
+  font-weight: 500;
+}
+
+.wake-home a:hover {
+  color: var(--accent, #2f5fa8);
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   2. NAVBAR COLORS
+   ========================================================= */
+
+body.quarto-light .navbar .navbar-brand,
+body.quarto-light .navbar .nav-link,
+body.quarto-light .navbar .nav-link .menu-text,
+body.quarto-light .navbar .navbar-brand .navbar-title {
+  color: #ffffff !important;
+}
+
+body.quarto-light .navbar .nav-link:hover,
+body.quarto-light .navbar .nav-link:focus,
+body.quarto-light .navbar .nav-link:hover .menu-text,
+body.quarto-light .navbar .nav-link:focus .menu-text {
+  color: #dfe3ff !important;
+}
+
+body.quarto-light .navbar .dropdown-toggle::after {
+  color: #ffffff !important;
+}
+
 .navbar-brand img,
 .navbar .navbar-logo {
   max-height: 40px;
   width: auto;
 }
 
-/* Clean circular photo, left-aligned, no ring */
+
+/* =========================================================
+   3. DARK MODE TOGGLE — SUN / MOON
+   ========================================================= */
+
+.quarto-color-scheme-toggle .bi {
+  display: none;
+}
+
+.quarto-color-scheme-toggle::before {
+  font-family: "bootstrap-icons" !important;
+  font-size: 1.15rem;
+  color: #ffffff;
+  cursor: pointer;
+  line-height: 1;
+  content: "\F5A2";
+}
+
+.quarto-color-scheme-toggle.alternate::before {
+  content: "\F494";
+}
+
+
+/* =========================================================
+   4. PROFILE IMAGE — TRESTLES
+   ========================================================= */
+
 .about-image img,
 .about-entity img,
-#hero-heading img,
 .quarto-about-trestles .about-image img {
   border-radius: 50% !important;
   aspect-ratio: 1 / 1 !important;
@@ -69,168 +141,178 @@ h2, h3 {
   border: none !important;
 }
 
-/* Social buttons: solid, readable */
-.about-link {
-  color: var(--uw-purple) !important;
-  border: 1px solid var(--uw-purple);
-  border-radius: 6px;
-  transition: all 0.15s ease-in-out;
-}
-.about-link:hover { background-color: var(--uw-purple); color: #fff !important; }
-
-.btn-primary { background-color: var(--uw-purple); border-color: var(--uw-purple); }
-.btn-primary:hover, .btn-primary:focus { background-color: var(--uw-metallic-gold); border-color: var(--uw-metallic-gold); }
-
-blockquote { border-left: 4px solid var(--uw-gold); padding-left: 1rem; }
-
-code { color: var(--uw-metallic-gold); }
-div.sourceCode { border-left: 3px solid var(--uw-gold); border-radius: 4px; }
-
-.nav-footer { border-top: 3px solid var(--uw-gold); }
-.nav-footer a { color: var(--uw-purple); }
 
 /* =========================================================
-   YOUR ORIGINAL STYLES (preserved; accent colors moved to UW palette)
+   5. RESEARCH PROJECT CARDS — TWO PER ROW
    ========================================================= */
 
 .project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   gap: 2rem;
   padding: 1rem 0;
 }
+
 .quarto-grid-item {
-  display: flex; flex-direction: column;
-  text-decoration: none; color: inherit;
-  background: #fff; border-radius: 20px; overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card, #fff);
+  border-radius: 14px;
+  overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
 }
-.quarto-grid-item:hover { transform: scale(1.03); box-shadow: 0 8px 24px rgba(75, 46, 131, 0.18); }
-.quarto-grid-item img { width: 100%; height: 200px; object-fit: cover; border-bottom: 1px solid #eee; }
+
+.quarto-grid-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(63, 81, 181, 0.18);
+}
+
+.quarto-grid-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border, #eee);
+}
+
 .card-title {
-  font-weight: 700; font-size: 1.1rem;
-  padding: 0.75rem 1rem 0 1rem; text-align: center; color: var(--uw-purple);
-}
-.card-description { font-size: 0.95rem; padding: 0.5rem 1rem 1rem 1rem; text-align: center; }
-
-#TOC, .toc, .tocify { color: var(--uw-purple); }
-#TOC a, .toc a, .tocify a { color: var(--uw-purple); }
-#TOC a.active, .tocify .tocify-focus {
-  color: var(--uw-purple) !important; font-weight: bold; border-left: 2px solid var(--uw-purple);
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 0.75rem 1rem 0 1rem;
+  text-align: center;
+  color: var(--indigo, #1b2a4a);
 }
 
-.colored-link {
-  color: var(--uw-purple); font-weight: 500; text-decoration: none;
-  border-bottom: 1px solid var(--uw-purple); transition: all 0.2s ease-in-out;
-}
-.colored-link:hover { color: var(--uw-metallic-gold); border-bottom: 1px solid var(--uw-metallic-gold); }
-
-ul li strong { color: var(--uw-metallic-gold); }
-ul li { margin-bottom: 0.6em; line-height: 1.45; }
-
-/* Navbar text white — LIGHT MODE ONLY */
-body.quarto-light .navbar .navbar-brand,
-body.quarto-light .navbar .nav-link,
-body.quarto-light .navbar .nav-link .menu-text,
-body.quarto-light .navbar .navbar-brand .navbar-title {
-  color: #ffffff !important;
-}
-body.quarto-light .navbar .nav-link:hover,
-body.quarto-light .navbar .nav-link:focus,
-body.quarto-light .navbar .nav-link:hover .menu-text,
-body.quarto-light .navbar .nav-link:focus .menu-text {
-  color: var(--uw-gold) !important;
-}
-body.quarto-light .navbar .dropdown-toggle::after {
-  color: #ffffff !important;
+.card-description {
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem 1rem 1rem;
+  text-align: center;
+  color: var(--muted, #555);
 }
 
-/* Hide Quarto's default toggle glyph */
-.quarto-color-scheme-toggle .bi { display: none; }
-
-/* Base icon styling */
-.quarto-color-scheme-toggle::before {
-  font-family: "bootstrap-icons" !important;
-  font-size: 1.15rem;
-  color: #ffffff;
-  cursor: pointer;
-  line-height: 1;
-}
-
-/* Default (light) → sun */
-.quarto-color-scheme-toggle::before {
-  content: "\F5A2";  /* bi-sun-fill */
-}
-
-/* Dark mode → moon. The toggle gets .alternate added in dark mode. */
-.quarto-color-scheme-toggle.alternate::before {
-  content: "\F494";  /* bi-moon-fill */
-}
 
 /* =========================================================
-   About-block social links — gold-accent rectangles (Option E)
+   6. TEACHING COURSE CARDS
    ========================================================= */
-.about-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 18px;
+  margin-top: 1.5rem;
 }
-.about-link {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 7px;
-  color: var(--uw-purple) !important;
-  background: transparent;
-  border: 0.5px solid #d8d2e6 !important;
-  border-left: 3px solid var(--uw-gold) !important;
-  border-radius: 6px !important;
-  padding: 7px 14px !important;
-  font-size: 0.92rem;
-  font-weight: 500;
-  text-decoration: none !important;
-  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+
+.course-card {
+  border: 1px solid var(--border, #e4e6e9);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--card, #fff);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
 }
-.about-link:hover,
-.about-link:focus {
-  background: rgba(75, 46, 131, 0.06);
-  border-left-color: var(--uw-metallic-gold) !important;
-  color: var(--uw-purple) !important;
+
+.course-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(63, 81, 181, 0.16);
 }
-.about-link i { font-size: 1rem; }
 
-/* Brand-colored icons inside the about links */
-.about-link i { transition: color 0.18s ease; }
+.course-banner {
+  height: 96px;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--indigo, #1b2a4a);
+  position: relative;
+}
 
-/* Email — keep purple (no brand color), or pick one */
-.about-link[href^="mailto:"] i { color: var(--uw-purple); }
+.course-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(63, 81, 181, 0.35),
+    rgba(63, 81, 181, 0.05)
+  );
+}
 
-/* LinkedIn blue */
-.about-link[href*="linkedin.com"] i { color: #0A66C2; }
+.course-role {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
 
-/* RPubs — its blue */
-.about-link[href*="rpubs.com"] i { color: #2C5AA0; }
+.role-instructor {
+  background: #ffffff;
+  color: var(--indigo, #1b2a4a);
+  border: 1px solid var(--indigo, #1b2a4a);
+}
 
-/* Google Scholar blue */
-.about-link[href*="scholar.google"] i { color: #4285F4; }
+.role-ta {
+  background: #eef2f9;
+  color: var(--indigo-dark, #14203a);
+  border: 1px solid var(--accent, #2f5fa8);
+}
 
-/* ResearchGate teal */
-.about-link[href*="researchgate.net"] i { color: #00CCBB; }
+.course-body {
+  padding: 14px 16px 16px;
+}
 
-/* ORCID green */
-.about-link[href*="orcid.org"] i { color: #A6CE39; }
+.course-title {
+  color: var(--indigo, #1b2a4a);
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.course-school {
+  color: var(--muted, #6b6577);
+  font-size: 0.8rem;
+  margin: 4px 0 6px;
+}
+
+.course-terms {
+  color: var(--indigo-dark, #14203a);
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.course-desc {
+  color: var(--ink, #2b2b2b);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 0;
+  opacity: 0.9;
+}
 
 
-/* Education timeline — dot markers, current program highlighted */
+/* =========================================================
+   7. EDUCATION TIMELINE
+   ========================================================= */
+
 .edu-timeline {
   margin: 1.2rem 0 0;
-  border-left: 2px solid #d8d2e6;
+  border-left: 2px solid var(--border, #d8d2e6);
 }
+
 .edu-item {
   position: relative;
   padding: 4px 0 18px 22px;
 }
-.edu-item:last-child { padding-bottom: 4px; }
+
+.edu-item:last-child {
+  padding-bottom: 4px;
+}
+
 .edu-item::before {
   content: "";
   position: absolute;
@@ -239,8 +321,9 @@ body.quarto-light .navbar .dropdown-toggle::after {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: var(--uw-purple);
+  background: var(--indigo, #1b2a4a);
 }
+
 .edu-item.edu-current::before {
   content: "\25B2";
   display: flex;
@@ -250,48 +333,318 @@ body.quarto-light .navbar .dropdown-toggle::after {
   color: #fff;
   line-height: 1;
 }
+
 .edu-degree {
-  color: var(--uw-purple);
+  color: var(--indigo, #1b2a4a);
   font-weight: 700;
   font-size: 1.05rem;
 }
+
 .edu-school {
-  color: var(--uw-ink);
+  color: var(--ink, #2b2b2b);
   opacity: 0.85;
   font-size: 0.95rem;
 }
+
 .edu-year {
-  color: var(--uw-metallic-gold);
+  color: var(--indigo-dark, #14203a);
   font-weight: 600;
 }
 
 
+/* =========================================================
+   8. TABLE OF CONTENTS
+   ========================================================= */
 
-/* Quote under the about-block links (left column) */
-.quarto-about-trestles .about-entity::after {
-  content: "“The best thing about being a statistician is that you get to play in everyone's backyard.” — John Tukey";
-  display: block;
-  margin-top: 1.4rem;
-  padding-top: 1.2rem;
-  border-top: 1px solid var(--uw-gold);
-  font-style: bold;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: var(--uw-metallic-gold);
-  max-width: 320px;
+#TOC,
+.toc,
+.tocify {
+  color: var(--indigo, #1b2a4a);
 }
-.project-grid {
-  display: grid !important;
-  grid-template-columns: repeat(2, 1fr) !important;
-  gap: 2rem;
-  padding: 1rem 0;
+
+#TOC a,
+.toc a,
+.tocify a {
+  color: var(--indigo, #1b2a4a);
 }
+
+#TOC a.active,
+.tocify .tocify-focus {
+  color: var(--indigo, #1b2a4a) !important;
+  font-weight: bold;
+  border-left: 2px solid var(--indigo, #1b2a4a);
+}
+
+
+/* =========================================================
+   9. PUBLICATIONS AND RESEARCH LINKS
+   ========================================================= */
+
+.colored-link {
+  color: var(--indigo, #1b2a4a);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid var(--indigo, #1b2a4a);
+  transition: all 0.2s ease-in-out;
+}
+
+.colored-link:hover {
+  color: var(--accent, #2f5fa8);
+  border-bottom-color: var(--accent, #2f5fa8);
+}
+
+
+/* =========================================================
+   10. AWARDS AND HONORS
+   ========================================================= */
+
+ul li strong {
+  color: var(--indigo-dark, #14203a);
+}
+
+ul li {
+  margin-bottom: 0.6em;
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   11. BODY CONTENT LINKS
+   ========================================================= */
+
+main a,
+.quarto-title-block + * a,
+#quarto-document-content a {
+  color: #2f5fa8;
+}
+
+main a:hover,
+#quarto-document-content a:hover {
+  color: #4a7bc8;
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   12. CORRECTED NAVBAR ALIGNMENT AND ICON SPACING
+   ========================================================= */
+
+/* Vertically align navigation elements */
+
+.navbar .navbar-collapse {
+  align-items: center !important;
+}
+
+/* Prevent body list styling from affecting navbar */
+
+.navbar .navbar-nav .nav-item {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+}
+
+/* Right-side navigation container */
+
+.navbar .navbar-nav.ms-auto {
+  display: flex;
+  align-items: center !important;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* Normalize CV, GitHub, and RPubs links */
+
+.navbar .navbar-nav.ms-auto .nav-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 36px;
+  min-width: 30px;
+  padding: 0 7px !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+/* Remove extra spacing from menu text */
+
+.navbar .navbar-nav.ms-auto .menu-text {
+  margin: 0 !important;
+  line-height: 1 !important;
+}
+
+/* Dark mode and reader mode container */
+
+.navbar .quarto-navbar-tools {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center;
+  gap: 6px;
+  margin-left: 6px;
+  padding: 0 !important;
+  flex-shrink: 0;
+}
+
+/* Normalize navigation tool dimensions */
+
+.navbar .quarto-navigation-tool,
+.navbar .quarto-color-scheme-toggle,
+.navbar .quarto-reader-toggle {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 30px;
+  height: 36px;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+  vertical-align: middle;
+}
+
+/* Consistent icon sizes */
+
+.navbar .navbar-nav.ms-auto .bi,
+.navbar .quarto-navbar-tools .bi,
+.navbar .quarto-color-scheme-toggle::before {
+  font-size: 19px !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+  margin: 0 !important;
+}
+
+/* Normalize icon alignment */
+
+.navbar .navbar-nav.ms-auto .bi::before,
+.navbar .quarto-navbar-tools .bi::before {
+  vertical-align: 0 !important;
+}
+
+/* Prevent icon-only links from taking excessive space */
+
+.navbar .navbar-nav.ms-auto .nav-link:has(.bi):not(:has(.menu-text)) {
+  width: 30px;
+  min-width: 30px;
+  padding: 0 !important;
+}
+
+/* Consistent navbar icon colors */
+
+.navbar .quarto-navbar-tools a,
+.navbar .quarto-navbar-tools button,
+.navbar .quarto-color-scheme-toggle::before {
+  color: #ffffff !important;
+}
+
+/* Subtle hover effect */
+
+.navbar .navbar-nav.ms-auto .nav-link:hover,
+.navbar .quarto-navbar-tools a:hover,
+.navbar .quarto-navbar-tools button:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+
+/* =========================================================
+   13. RESPONSIVE DESIGN — TABLETS AND MOBILE
+   ========================================================= */
+
+@media (min-width: 992px) {
+
+  .navbar .navbar-nav {
+    align-items: center !important;
+  }
+
+  .navbar .navbar-nav.ms-auto {
+    flex-direction: row;
+  }
+
+}
+
+@media (max-width: 991.98px) {
+
+  .navbar .navbar-nav.ms-auto {
+    gap: 4px;
+    align-items: flex-start !important;
+  }
+
+  .navbar .quarto-navbar-tools {
+    margin-left: 0;
+    gap: 6px;
+  }
+
+}
+
 @media (max-width: 600px) {
-  .project-grid { grid-template-columns: 1fr !important; }
+
+  .wake-home {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .wake-text {
+    min-width: 0;
+  }
+
+  .wake-name {
+    font-size: 1.9rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr !important;
+  }
+
 }
-.about-image img,
-.about-entity img,
-.quarto-about-trestles .about-image img {
-  image-rendering: auto;
-  transform: translateZ(0);
+/* =========================================================
+   FINAL NAVBAR SPACING FIX
+   ========================================================= */
+
+@media (min-width: 992px) {
+
+  /* Keep right-side navigation items together */
+  .navbar .navbar-nav.navbar-nav-scroll.ms-auto,
+  .navbar .navbar-nav.ms-auto {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-grow: 0 !important;
+    width: auto !important;
+    gap: 8px !important;
+    margin-left: auto !important;
+    margin-right: 0 !important;
+  }
+
+  /* Prevent CV and icon containers from stretching */
+  .navbar .navbar-nav.ms-auto > li {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Consistent link spacing */
+  .navbar .navbar-nav.ms-auto .nav-link {
+    width: auto !important;
+    min-width: 0 !important;
+    padding: 0 8px !important;
+  }
+
+  /* Align dark mode and reader mode */
+  .navbar .quarto-navbar-tools {
+    flex: 0 0 auto !important;
+    gap: 8px !important;
+    margin-left: 8px !important;
+  }
+}
+
+/* Remove unwanted underline from theme toggle */
+.navbar .quarto-color-scheme-toggle,
+.navbar .quarto-color-scheme-toggle:hover,
+.navbar .quarto-color-scheme-toggle::before {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
 }

@@ -1,56 +1,415 @@
+
 /*-- scss:defaults --*/
+
 // =========================================================
-//  University of Washington brand theme — LIGHT
-//  Husky Purple #4B2E83 | Husky Gold #B7A57A | Metallic Gold #85754D
+// Wakefield / MkDocs Material — Light Theme
 // =========================================================
 
-$uw-purple:        #4B2E83;
-$uw-purple-light:  #6a4ba8;
-$uw-gold:          #B7A57A;
-$uw-metallic-gold: #85754D;
+$indigo:        #1b2a4a;
+$indigo-bright: #2f4d80;
+$indigo-dark:   #14203a;
+$ink:           #1f2430;
 
-// Bootstrap / cosmo variable overrides
-$primary:    $uw-purple;
-$link-color: $uw-purple;
-$body-color: #2b2b2b;
-$body-bg:    #ffffff;
-$navbar-bg:  $uw-purple;
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+
+$font-family-sans-serif: "Roboto", -apple-system,
+  BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+
+$primary:          $indigo;
+$link-color:       #2f5fa8;
+$link-hover-color: $indigo-bright;
+$body-color:       $ink;
+$body-bg:          #ffffff;
+$navbar-bg:        #1b2a4a;
+$navbar-fg:        #ffffff;
+$navbar-hl:        #dfe3ff;
+
 
 /*-- scss:rules --*/
+
+
+// =========================================================
+// 1. LIGHT MODE COLOR VARIABLES
+// =========================================================
+
 :root {
-  --uw-purple: #{$uw-purple};
-  --uw-purple-light: #{$uw-purple-light};
-  --uw-gold: #{$uw-gold};
-  --uw-metallic-gold: #{$uw-metallic-gold};
-  --uw-bg: #ffffff;
-  --uw-bg-soft: #f6f4fa;
-  --uw-ink: #2b2b2b;
-  --uw-muted: #5a5566;
-  --uw-card: #ffffff;
-  --uw-border: #e7e2ef;
-  --uw-hero-text: #ffffff;
+  --indigo: #1b2a4a;
+  --indigo-bright: #2f4d80;
+  --indigo-dark: #14203a;
+  --accent: #2f5fa8;
+  --ink: #1f2430;
+  --muted: #5a5f6b;
+  --border: #e4e6ea;
+  --card: #ffffff;
+  --bg-soft: #f5f6f8;
+  --bg: #ffffff;
 }
 
-body { color: var(--uw-ink); line-height: 1.6; }
 
-a { color: var(--uw-purple); text-decoration: none; }
-a:hover, a:focus { color: var(--uw-metallic-gold); }
+// =========================================================
+// 2. BODY AND TYPOGRAPHY
+// =========================================================
 
-h1, h4 { color: var(--uw-purple); font-weight: 700; }
-h2, h3 {
-  color: var(--uw-purple);
+body {
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-family: "Roboto", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+main p,
+main li,
+main td,
+main th,
+main dd,
+main dt,
+main blockquote,
+.wake-affil,
+.wake-findme,
+.lead {
+  color: var(--ink);
+}
+
+.text-muted,
+figcaption {
+  color: var(--muted) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--ink);
   font-weight: 700;
-  border-bottom: 2px solid var(--uw-gold);
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+h2 {
+  border-bottom: 1px solid var(--border);
   padding-bottom: 0.3rem;
   margin-top: 1.8em;
+  font-weight: 500;
 }
 
-.navbar { box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
-.navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--uw-gold) !important; }
-.navbar .dropdown-menu { border-top: 3px solid var(--uw-gold); }
-.navbar .dropdown-item:hover { background: rgba(75,46,131,0.08); color: var(--uw-purple); }
 
-.nav-footer { border-top: 3px solid var(--uw-gold); }
-.nav-footer a { color: var(--uw-purple); }
+// =========================================================
+// 3. LINKS
+// =========================================================
 
-code { color: var(--uw-metallic-gold); }
+a {
+  color: var(--indigo);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+main a,
+#quarto-document-content a,
+.wake-home a,
+.colored-link {
+  color: var(--accent) !important;
+}
+
+main a:hover,
+#quarto-document-content a:hover,
+.wake-home a:hover,
+.colored-link:hover {
+  color: var(--indigo-bright) !important;
+  text-decoration: underline;
+}
+
+
+// =========================================================
+// 4. NAVIGATION BAR
+// =========================================================
+
+.navbar {
+  background: #1b2a4a !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title,
+.navbar .navbar-nav .nav-link,
+.navbar .nav-link .menu-text {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link:hover .menu-text {
+  color: #dfe3ff !important;
+  text-decoration: none;
+}
+
+.navbar .navbar-nav .nav-item {
+  margin-bottom: 0 !important;
+}
+
+.navbar .navbar-brand:hover {
+  text-decoration: none;
+}
+
+.navbar .dropdown-toggle::after {
+  color: #ffffff !important;
+}
+
+
+// =========================================================
+// 5. NAVBAR ICON COLORS
+// Alignment and dimensions are handled in styles.css
+// =========================================================
+
+.navbar .navbar-nav.ms-auto .nav-link,
+.navbar .navbar-nav.ms-auto .bi,
+.navbar .quarto-navbar-tools,
+.navbar .quarto-navbar-tools a,
+.navbar .quarto-navbar-tools button,
+.navbar .quarto-color-scheme-toggle::before,
+.navbar .quarto-reader-toggle,
+.navbar #quarto-search {
+  color: #ffffff !important;
+}
+
+.navbar .quarto-navbar-tools a:hover,
+.navbar .quarto-navbar-tools button:hover,
+.navbar .quarto-color-scheme-toggle:hover::before {
+  color: #dfe3ff !important;
+}
+
+
+// =========================================================
+// 6. DROPDOWN MENUS
+// =========================================================
+
+.navbar .dropdown-menu {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--indigo);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+}
+
+.navbar .dropdown-item,
+.navbar .dropdown-item .dropdown-text {
+  color: var(--ink) !important;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background: rgba(63, 81, 181, 0.08);
+  color: var(--indigo-dark) !important;
+}
+
+
+// =========================================================
+// 7. HOMEPAGE
+// =========================================================
+
+.wake-name {
+  color: var(--ink);
+}
+
+.wake-affil,
+.wake-findme {
+  color: var(--ink);
+}
+
+.wake-affil strong,
+.wake-findme strong {
+  color: var(--indigo-dark);
+}
+
+
+// =========================================================
+// 8. RESEARCH PROJECT CARDS
+// =========================================================
+
+.quarto-grid-item,
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+.quarto-grid-item:hover,
+.project-card:hover {
+  box-shadow: 0 8px 24px rgba(27, 42, 74, 0.12);
+}
+
+.card-title,
+.project-title {
+  color: var(--indigo);
+}
+
+.card-description,
+.project-description {
+  color: var(--muted);
+}
+
+
+// =========================================================
+// 9. TEACHING CARDS
+// =========================================================
+
+.course-card {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+.course-card:hover {
+  box-shadow: 0 8px 24px rgba(27, 42, 74, 0.12);
+}
+
+.course-title {
+  color: var(--indigo);
+}
+
+.course-school {
+  color: var(--muted);
+}
+
+.course-terms {
+  color: var(--indigo-dark);
+}
+
+.course-desc {
+  color: var(--ink);
+}
+
+.role-instructor {
+  background: #ffffff;
+  color: var(--indigo);
+  border-color: var(--indigo);
+}
+
+.role-ta {
+  background: #eef2f9;
+  color: var(--indigo-dark);
+  border-color: var(--accent);
+}
+
+
+// =========================================================
+// 10. EDUCATION TIMELINE
+// =========================================================
+
+.edu-timeline {
+  border-left-color: var(--border);
+}
+
+.edu-item::before {
+  background: var(--indigo);
+}
+
+.edu-item.edu-current::before {
+  color: #ffffff;
+}
+
+.edu-degree {
+  color: var(--indigo);
+}
+
+.edu-school {
+  color: var(--ink);
+}
+
+.edu-year {
+  color: var(--indigo-dark);
+}
+
+
+// =========================================================
+// 11. AWARDS AND HONORS
+// =========================================================
+
+main ul li strong {
+  color: var(--indigo-dark);
+}
+
+
+// =========================================================
+// 12. TABLE OF CONTENTS
+// =========================================================
+
+#TOC,
+.toc,
+.tocify {
+  color: var(--muted);
+}
+
+#TOC a,
+.toc a,
+.tocify a {
+  color: var(--indigo) !important;
+}
+
+#TOC a.active,
+.tocify .tocify-focus {
+  color: var(--indigo) !important;
+  font-weight: 700;
+  border-left-color: var(--indigo);
+}
+
+
+// =========================================================
+// 13. TABLES AND CODE BLOCKS
+// =========================================================
+
+table {
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+thead {
+  background: var(--bg-soft);
+}
+
+td, th {
+  border-color: var(--border);
+}
+
+code {
+  color: var(--indigo-dark);
+}
+
+pre {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+
+// =========================================================
+// 14. FOOTER
+// =========================================================
+
+.nav-footer {
+  background: var(--bg-soft);
+  border-top: 2px solid var(--indigo);
+  color: var(--muted);
+}
+
+.nav-footer a {
+  color: var(--indigo) !important;
+}
+
+.nav-footer a:hover {
+  color: var(--accent) !important;
+}
+
+
+// =========================================================
+// 15. TEXT SELECTION
+// =========================================================
+
+::selection {
+  background: #dce6f7;
+  color: #14203a;
+}

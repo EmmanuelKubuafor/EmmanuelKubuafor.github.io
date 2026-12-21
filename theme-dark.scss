@@ -1,121 +1,407 @@
+
+/*-- scss:defaults --*/
+
+// =========================================================
+// Wakefield / MkDocs Material — Dark Theme
+// =========================================================
+
+$indigo:        #9db4e0;
+$indigo-bright: #c0d0f0;
+$indigo-dark:   #6a84c0;
+$ink:           #e6e8ee;
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+
+$font-family-sans-serif: "Roboto", -apple-system,
+  BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+
+$primary:         $indigo;
+$link-color:      $indigo;
+$link-hover-color: $indigo-bright;
+$body-color:      $ink;
+$body-bg:         #1a1d24;
+$navbar-bg:       #15171d;
+$navbar-fg:       #e6e8ee;
+$navbar-hl:       $indigo-bright;
+
+
 /*-- scss:rules --*/
 
-/* =========================================================
-   University of Washington dark-mode overrides
-   Loaded only in dark mode via theme: [cosmo, theme-dark.scss]
-   ========================================================= */
+
+// =========================================================
+// 1. DARK MODE COLOR VARIABLES
+// =========================================================
 
 :root {
-  --uw-purple: #9b7fd4;
-  --uw-purple-soft: #b9a3e3;
-  --uw-gold: #c9b78e;
-  --uw-metallic-gold: #B7A57A;
-  --uw-bg: #1a1625;
-  --uw-bg-soft: #241d33;
-
-  /* Override Bootstrap/cosmo body text so prose is white, not faded gray */
-  --bs-body-color: #e8e6ed;
-  --bs-body-color-rgb: 232, 230, 237;
-  --bs-emphasis-color: #ffffff;
-  --bs-secondary-color: rgba(232, 230, 237, 0.85);
+  --indigo: #9db4e0;
+  --indigo-bright: #c0d0f0;
+  --indigo-dark: #9db4e0;
+  --accent: #9db4e0;
+  --ink: #e6e8ee;
+  --muted: #a9adb8;
+  --border: #353a45;
+  --card: #242832;
+  --bg-soft: #242832;
+  --bg: #1a1d24;
 }
 
-body { background-color: var(--uw-bg); color: #e8e6ed; }
 
-/* Force white text on all non-link prose */
-body,
-p, li, span, td, th, dd, dt,
-.about-entity, .about-entity p,
-.quarto-about-trestles .about-entity,
-.about-contents, .about-contents p,
-figcaption, .figure-caption,
-.lead, blockquote {
-  color: #e8e6ed !important;
-}
-.text-muted, .navbar-text { color: #c4c0cf !important; }
+// =========================================================
+// 2. BODY AND TYPOGRAPHY
+// =========================================================
 
-/* Links stay on brand color (override the white above) */
-a, .about-link, #TOC a, .toc a, .tocify a, .colored-link { color: var(--uw-gold) !important; }
-a:hover, a:focus { color: var(--uw-purple-soft) !important; }
-
-h1, h4 { color: var(--uw-purple); }
-h2, h3 { color: var(--uw-purple); border-bottom: 2px solid var(--uw-metallic-gold); }
-
-.navbar { background-color: #2d2240 !important; }
-.navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--uw-gold) !important; }
-.navbar .dropdown-menu { background-color: var(--uw-bg-soft); border-top: 3px solid var(--uw-metallic-gold); }
-.navbar .dropdown-item { color: #e8e6ed; }
-.navbar .dropdown-item:hover { background-color: rgba(155, 127, 212, 0.15); color: var(--uw-purple-soft); }
-
-/* Clean circular photo, left-aligned, no ring */
-.about-image img,
-.about-entity img,
-#hero-heading img,
-.quarto-about-trestles .about-image img {
-  border-radius: 50% !important;
-  aspect-ratio: 1 / 1 !important;
-  width: 220px !important;
-  height: 220px !important;
-  object-fit: cover !important;
-  border: none !important;
+body {
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-family: "Roboto", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 
-/* Social buttons */
-.about-link { border: 1px solid var(--uw-gold); border-radius: 6px; }
-.about-link:hover { background-color: var(--uw-gold); color: var(--uw-bg) !important; }
+main p,
+main li,
+main td,
+main th,
+main dd,
+main dt,
+main blockquote,
+.wake-affil,
+.wake-findme,
+.lead {
+  color: var(--ink);
+}
 
-.btn-primary { background-color: var(--uw-purple); border-color: var(--uw-purple); color: var(--uw-bg); }
-.btn-primary:hover, .btn-primary:focus { background-color: var(--uw-gold); border-color: var(--uw-gold); color: var(--uw-bg); }
+.text-muted,
+figcaption {
+  color: var(--muted) !important;
+}
 
-blockquote { border-left: 4px solid var(--uw-metallic-gold); }
+h1, h2, h3, h4, h5, h6 {
+  color: var(--ink);
+  font-family: "Roboto", sans-serif;
+}
 
-code { color: var(--uw-gold) !important; }
-div.sourceCode { background-color: var(--uw-bg-soft); border-left: 3px solid var(--uw-metallic-gold); }
+h1 {
+  font-weight: 700;
+}
 
-.nav-footer { background-color: #2d2240; border-top: 3px solid var(--uw-metallic-gold); }
-.nav-footer a { color: var(--uw-gold) !important; }
-
-/* Your original selectors — dark variants */
-.quarto-grid-item { background: var(--uw-bg-soft); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); }
-.quarto-grid-item:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55); }
-.quarto-grid-item img { border-bottom: 1px solid #3a3050; }
-.card-title { color: var(--uw-purple-soft); }
-
-#TOC a.active, .tocify .tocify-focus { color: var(--uw-purple-soft) !important; border-left: 2px solid var(--uw-gold); }
-
-.colored-link { border-bottom: 1px solid var(--uw-gold); }
-.colored-link:hover { color: var(--uw-purple-soft) !important; border-bottom: 1px solid var(--uw-purple-soft); }
-
-ul li strong { color: var(--uw-gold) !important; }
-
-/* About-block social links — gold-accent rectangles (Option E), dark */
-.about-link {
-  color: var(--uw-gold) !important;
-  background: transparent;
-  border: 0.5px solid #3a3050 !important;
-  border-left: 3px solid var(--uw-metallic-gold) !important;
-  border-radius: 6px !important;
-  padding: 7px 14px !important;
+h2 {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.3rem;
   font-weight: 500;
 }
-.about-link:hover,
-.about-link:focus {
-  background: rgba(155, 127, 212, 0.12);
-  border-left-color: var(--uw-gold) !important;
-  color: var(--uw-purple-soft) !important;
+
+
+// =========================================================
+// 3. LINKS
+// =========================================================
+
+a {
+  color: var(--indigo);
+  text-decoration: none;
 }
 
-/* Education timeline — dark */
-.edu-timeline { border-left: 2px solid #3a3050; }
-.edu-item::before { background: var(--uw-purple); }
-.edu-item.edu-current::before { color: var(--uw-bg); }
-.edu-degree { color: var(--uw-purple); }
-.edu-timeline .edu-school { color: #e8e6ed !important; opacity: 0.9; }
-.edu-timeline .edu-school .edu-year { color: var(--uw-gold) !important; }.edu-year { color: var(--uw-gold); }
-
-
-.quarto-about-trestles .about-entity::after {
-  border-top: 1px solid var(--uw-metallic-gold);
-  color: var(--uw-gold);
+a:hover,
+a:focus {
+  color: var(--indigo-bright);
+  text-decoration: underline;
 }
 
+main a,
+#quarto-document-content a,
+.wake-home a,
+.colored-link {
+  color: var(--indigo) !important;
+}
+
+main a:hover,
+#quarto-document-content a:hover,
+.wake-home a:hover,
+.colored-link:hover {
+  color: var(--indigo-bright) !important;
+}
+
+
+// =========================================================
+// 4. NAVIGATION BAR
+// =========================================================
+
+.navbar {
+  background: #15171d !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title,
+.navbar .navbar-nav .nav-link,
+.navbar .nav-link .menu-text {
+  color: #e6e8ee !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link:hover .menu-text {
+  color: var(--indigo-bright) !important;
+  text-decoration: none;
+}
+
+.navbar .navbar-nav .nav-item {
+  margin-bottom: 0 !important;
+}
+
+.navbar .navbar-brand:hover {
+  text-decoration: none;
+}
+
+
+// =========================================================
+// 5. NAVBAR ICON COLORS
+// Alignment and dimensions are handled in styles.css
+// =========================================================
+
+.navbar .navbar-nav.ms-auto .nav-link,
+.navbar .navbar-nav.ms-auto .bi,
+.navbar .quarto-navbar-tools,
+.navbar .quarto-navbar-tools a,
+.navbar .quarto-navbar-tools button,
+.navbar .quarto-color-scheme-toggle::before,
+.navbar .quarto-reader-toggle,
+.navbar #quarto-search {
+  color: #e6e8ee !important;
+}
+
+.navbar .quarto-navbar-tools a:hover,
+.navbar .quarto-navbar-tools button:hover,
+.navbar .quarto-color-scheme-toggle:hover::before {
+  color: var(--indigo-bright) !important;
+}
+
+
+// =========================================================
+// 6. DROPDOWN MENUS
+// =========================================================
+
+.navbar .dropdown-menu {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--indigo);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.navbar .dropdown-item,
+.navbar .dropdown-item .dropdown-text {
+  color: var(--ink) !important;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background: rgba(157, 180, 224, 0.12);
+  color: var(--indigo-bright) !important;
+}
+
+
+// =========================================================
+// 7. HOMEPAGE
+// =========================================================
+
+.wake-name {
+  color: var(--ink);
+}
+
+.wake-affil,
+.wake-findme {
+  color: var(--ink);
+}
+
+.wake-affil strong,
+.wake-findme strong {
+  color: var(--indigo-bright);
+}
+
+
+// =========================================================
+// 8. RESEARCH PROJECT CARDS
+// =========================================================
+
+.quarto-grid-item,
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+.quarto-grid-item:hover,
+.project-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.card-title,
+.project-title {
+  color: var(--indigo-bright);
+}
+
+.card-description,
+.project-description {
+  color: var(--muted);
+}
+
+
+// =========================================================
+// 9. TEACHING CARDS
+// =========================================================
+
+.course-card {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+.course-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.course-title {
+  color: var(--indigo-bright);
+}
+
+.course-school {
+  color: var(--muted);
+}
+
+.course-terms {
+  color: var(--indigo);
+}
+
+.course-desc {
+  color: var(--ink);
+}
+
+.role-instructor {
+  background: #344563;
+  color: #e6e8ee;
+  border-color: #6a84c0;
+}
+
+.role-ta {
+  background: #303644;
+  color: #c0d0f0;
+  border-color: #6a84c0;
+}
+
+
+// =========================================================
+// 10. EDUCATION TIMELINE
+// =========================================================
+
+.edu-timeline {
+  border-left-color: var(--border);
+}
+
+.edu-item::before {
+  background: var(--indigo);
+}
+
+.edu-item.edu-current::before {
+  color: #15171d;
+}
+
+.edu-degree {
+  color: var(--indigo-bright);
+}
+
+.edu-school {
+  color: var(--ink);
+}
+
+.edu-year {
+  color: var(--indigo);
+}
+
+
+// =========================================================
+// 11. AWARDS AND HONORS
+// =========================================================
+
+main ul li strong {
+  color: var(--indigo-bright);
+}
+
+
+// =========================================================
+// 12. TABLE OF CONTENTS
+// =========================================================
+
+#TOC,
+.toc,
+.tocify {
+  color: var(--muted);
+}
+
+#TOC a,
+.toc a,
+.tocify a {
+  color: var(--indigo) !important;
+}
+
+#TOC a.active,
+.tocify .tocify-focus {
+  color: var(--indigo-bright) !important;
+  border-left-color: var(--indigo);
+}
+
+
+// =========================================================
+// 13. TABLES AND CODE BLOCKS
+// =========================================================
+
+table {
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+thead {
+  background: var(--bg-soft);
+}
+
+td, th {
+  border-color: var(--border);
+}
+
+code {
+  color: var(--indigo-bright);
+}
+
+pre {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+
+// =========================================================
+// 14. FOOTER
+// =========================================================
+
+.nav-footer {
+  background: #15171d;
+  border-top: 2px solid var(--indigo-dark);
+  color: var(--muted);
+}
+
+.nav-footer a {
+  color: var(--indigo) !important;
+}
+
+.nav-footer a:hover {
+  color: var(--indigo-bright) !important;
+}
+
+
+// =========================================================
+// 15. TEXT SELECTION
+// =========================================================
+
+::selection {
+  background: #344563;
+  color: #ffffff;
+}

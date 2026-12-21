@@ -1,0 +1,32 @@
+---
+title: ""
+description-meta: "Academic website for Emmanuel Kubuafor, statistician."
+page-navigation: false
+toc: false
+page-layout: full
+---
+
+```{=html}
+<div class="wake-home">
+  <img class="wake-photo" src="files/images/pic_square.png" alt="Emmanuel Kubuafor" />
+  <h1 class="wake-name">Emmanuel Kubuafor</h1>
+  <p class="wake-affil"><strong>Department</strong>&nbsp;&nbsp;Biostatistics&nbsp;&nbsp;|&nbsp;&nbsp;<strong>University of Washington, Seattle</strong></p>
+  <p class="wake-findme"><strong>Find me on</strong>&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=BXzI-m8AAAAJ&hl=en" target="_blank">Google Scholar</a> · <a href="https://orcid.org/0009-0000-7315-4041" target="_blank">ORCID</a> · <a href="https://www.linkedin.com/in/emmanuel-kubuafor-gstat-93b355263/" target="_blank">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Emmanuel-Kubuafor-2" target="_blank">ResearchGate</a></p>
+</div>
+```
+
+## About
+
+I am a statistician and Ph.D. student in Biostatistics at the [University of Washington](https://www.washington.edu). I completed my M.S. in Statistics at the [University of New Mexico](https://www.unm.edu) and my B.Sc. in Actuarial Science at the [University of Ghana](https://www.ug.edu.gh).
+
+My research uses statistical methods to answer applied questions in health and population data, with an emphasis on work that is both methodologically sound and useful to the people making clinical and policy decisions.
+
+Teaching and mentoring matter to me as much as research. I teach and tutor students in quantitative coursework and mentor those from underrepresented backgrounds finding their footing in STEM. I am also actively involved with the [American Statistical Association](https://www.amstat.org).
+
+## Explore the site
+
+- [Research and publications](publications.qmd)
+- [Academic projects](projects.qmd)
+- [Teaching](teaching.qmd)
+- [Awards and honors](Awards.qmd)
+- [Featured posts](posts.qmd)

@@ -1,8 +1,9 @@
+
 project:
   type: website
   output-dir: docs
 
-# Meta
+# Website metadata
 description-meta: "Academic website for Emmanuel Kubuafor, statistician and data scientist."
 author-meta: "Emmanuel Kubuafor"
 
@@ -11,63 +12,96 @@ website:
   google-analytics: "G-P4RRCG44LP"
   image: "files/images/Profile picture_Emmanuel_Kubuafor.jpg"
   description: "Personal academic site for research, teaching, and projects"
+
+  # Navigation bar
   navbar:
-    background: "#4B2E83"
+    background: "#1b2a4a"
     foreground: "#FFFFFF"
     pinned: true
-    logo: files/images/uw logo 2.png
-    logo-alt: "University of Washington"
+
     left:
       - text: Home
         href: index.qmd
+
       - text: Research
         menu:
           - text: Selected Manuscripts
             href: publications.qmd
+
           - text: Academic Projects
             href: projects.qmd
+
       - text: Teaching
         href: teaching.qmd
+
       - text: Awards & Honors
         href: Awards.qmd
+
       - text: Featured Posts
         href: posts.qmd
+
     right:
       - text: CV
         href: files/CV.pdf
         target: _blank
+
       - icon: github
         href: https://github.com/EmmanuelKubuafor
         target: _blank
+        aria-label: GitHub
+
+      - icon: file-text
+        href: https://rpubs.com/Emmanuel_Kubuafor
+        target: _blank
+        aria-label: RPubs
+
+  # Page navigation
   page-navigation: true
+  back-to-top-navigation: true
+
+  # Website footer
   page-footer:
-    left: "[EmmanuelKubuafor](https://github.com/EmmanuelKubuafor) &copy; <script>document.write(new Date().getFullYear())</script>"
-    center: 'Last updated <script>document.write(new Date(document.lastModified).toLocaleDateString("en-US", {year:"numeric", month:"long", day:"numeric"}))</script>'
+    left: "[Emmanuel Kubuafor](https://github.com/EmmanuelKubuafor) &copy; <script>document.write(new Date().getFullYear())</script>"
+
+    center: "Last updated <script>document.write(new Date(document.lastModified).toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'}))</script>"
+
     right:
       - icon: github
         href: https://github.com/EmmanuelKubuafor
         target: _blank
-      #- icon: file-text
-        # text: Rpubs
-        # href: https://rpubs.com/Emmanuel_Kubuafor
-        # target: _blank
+
+      - icon: file-text
+        text: RPubs
+        href: https://rpubs.com/Emmanuel_Kubuafor
+        target: _blank
+
+  # Website search
   search:
     location: navbar
-    type: textbox
+    type: overlay
+
+  # Website features
   reader-mode: true
   draft-mode: unlinked
+
+  # GitHub repository
   repo-url: https://github.com/EmmanuelKubuafor/EmmanuelKubuafor.github.io
+
+  # Social media metadata
   open-graph: true
   twitter-card: true
+
   site-url: "https://EmmanuelKubuafor.github.io"
 
+# Website appearance
 format:
   html:
     theme:
-      light: cosmo
+      light: [cosmo, theme-light.scss]
       dark: [cosmo, theme-dark.scss]
-    css:
-      - styles.css
+
+    css: styles.css
+
     toc: true
     page-layout: full
     footnotes-hover: true
@@ -78,6 +112,7 @@ format:
     link-external-icon: false
     link-external-newwindow: true
     email-obfuscation: javascript
+
     include-in-header:
       - "files/includes/_academic.qmd"
       - "analytics.html"
