@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "",
-    "section": "",
-    "text": "Emmanuel Kubuafor\n    Department  Biostatistics  |  University of Washington, Seattle\n    Find me on  Google Scholar · ORCID · LinkedIn · ResearchGate · Email"
-  },
-  {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "",
-    "section": "About",
-    "text": "About\nI am a statistician and Ph.D. student in Biostatistics at the University of Washington. I completed my M.S. in Statistics at the University of New Mexico and my B.Sc. in Actuarial Science at the University of Ghana.\nMy research uses statistical methods to answer applied questions in health and population data, with an emphasis on work that is both methodologically sound and useful to the people making clinical and policy decisions.\nTeaching and mentoring matter to me as much as research. I teach and tutor students in quantitative coursework and mentor those from underrepresented backgrounds finding their footing in STEM. I am also actively involved with the American Statistical Association."
-  },
-  {
-    "objectID": "index.html#explore-the-site",
-    "href": "index.html#explore-the-site",
-    "title": "",
-    "section": "Explore the site",
-    "text": "Explore the site\n\nResearch and publications\nAcademic projects\nTeaching\nAwards and honors\nFeatured posts"
-  },
-  {
     "objectID": "posts.html",
     "href": "posts.html",
     "title": "Featured Posts",
@@ -35,67 +14,53 @@
     "text": "Kubuafor, E., Baidoo, D., Duah, A., Amevor, R., Okeke, O. J., Quaye, D., & Appiah, P. O. (2025). Latent Spatial Heterogeneity in U.S. Cancer Mortality: A Multi-Site Clustering and Spatial Autocorrelation Analysis.\narXiv:2508.12188\nKubuafor, E., Baidoo, D., Okeke, O. J., Amevor, R., Arhin, G., & Korley, J. T. (2025). Evaluation of Time Series Forecasting Models for Predicting Lung Cancer Mortality Rates in the United States: A Comparison with Altuhaifa (2023) Study.\narXiv:2508.16052\nBaidoo, D., Kubuafor, E., Joshua, O. O., Osarfo, S. F., Agyei-Owusu, F. A., Akuoko-Frimpong, J., & Benyi, B. (2025). Comparing Malaria Trends in the Comoros Islands: ARIMA Modeling and Retrospective Analysis.\narXiv:2508.16018\nAmevor, R., Kubuafor, E., Baidoo, D., Salifu, J., Gonnage, K. M., & Okeke, O. J. (2025). Integrative Prognostic Modeling of Breast Cancer Survival with Gene Expression and Clinical Data.\narXiv:2508.16740\nBaidoo, D., Kubuafor, E., Osarfo, S. F., Agyei-Owusu, F. A., Frimpong, J. A., Amevor, R., & Aboagye, F. (2025). Bayesian Hierarchical Methods for Surveillance of Cervical Dystonia Treatments.\narXiv:2508.15762\nOkeke, O. J., Nwaogu, C., Oladoyin, O. O., Kubuafor, E., Baidoo, D., Akinyemi, T., & Fabunmi, I. A. (2025). Assessing the Influence of Locational Suitability on the Spatial Distribution of Household Wealth in Bernalillo County, NM.\narXiv:2510.11048\nOkeke, O. J., Kubuafor, E. (2025). Optimizing Cattle Ranching Locations in Chaves County, New Mexico: A GIS-based Assessment of Ecological Resources and Spatial Relationships to Active and Abandoned Oil and Gas Wells.\nLink\n\n\n\n\n\n     \n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "Awards.html#section",
-    "href": "Awards.html#section",
-    "title": "Awards & Honors",
-    "section": "2026",
-    "text": "2026\n\nOutstanding Graduate Student in Teaching — University of New Mexico\nDepartmental recognition for excellence in undergraduate instruction.\nTeaching Statistical Thinking with GAISE Workshop Travel Award — NSF-Funded EAPOST Program\nSupport to attend a workshop on evidence-based statistics pedagogy.\nNISS Writing Workshop for Junior Researchers Travel Award — National Institute of Statistical Sciences\nSelected for a national scientific-writing workshop for early-career researchers.\nStatistics in Pharmaceuticals (SIP) Travel Scholarship — University of Connecticut\nTravel support to attend and present at the SIP conference.\nPharmaSUG Student Scholarship — Pharmaceutical Industry SAS® Users Group\nStudent award supporting participation in the PharmaSUG conference.\nStudent Research Grant — University of New Mexico\nFunded research dissemination at national meetings.\nSSPA Conference Grant — ASA Section for Statistical Programmers & Analysts\nTravel grant for the Joint Statistical Meetings.\nJSM Early Career Travel Award — American Statistical Association\nSupport to attend and present at the 2026 Joint Statistical Meetings in Boston, MA.\nAfrican American Conference Assistance Award — University of New Mexico\nTravel support to attend conferences."
-  },
-  {
-    "objectID": "Awards.html#section-1",
-    "href": "Awards.html#section-1",
-    "title": "Awards & Honors",
-    "section": "2025",
-    "text": "2025\n\nLester R. Curtin Award — American Statistical Association\nAwarded to a promising student in statistics within the government and public-health community.\nJSM Early Career Travel Award — American Statistical Association\nSupport to attend the 2025 Joint Statistical Meetings.\nSSPA Conference Grant — ASA Section for Statistical Programmers & Analysts\nTravel grant for JSM 2025.\nSymposium on Data Science and Statistics Travel Award — American Statistical Association\nTravel grant for SDSS 2025.\nDiversity Mentorship Program Award — American Statistical Association\nFunded participation in the ASA Diversity Mentorship Program\nStudent Research Grant — University of New Mexico\nSupport for original research and its dissemination.\nProfessional Development Grant — University of New Mexico\nSupported participation in national statistical training workshops.\nGraduate Community Mentoring Scholarship — University of New Mexico\nAwarded for academic promise and engagement in UNM’s graduate mentoring community\nSouth Central Topology IV Travel Award — Texas A&M University\nTravel support to participate in the South Central Topology conference.\nGolden Key International Honour Society — University of New Mexico\nRecognized for placement among the top 15% of UNM graduates for academic excellence."
-  },
-  {
-    "objectID": "Awards.html#section-2",
-    "href": "Awards.html#section-2",
-    "title": "Awards & Honors",
-    "section": "2024",
-    "text": "2024\n\nGraduate Scholarship of Teaching and Learning — University of New Mexico\nRecognized for excellence in pedagogical research and evidence-based teaching.\nProject for New Mexico Graduates of Color Scholarship — University of New Mexico\nHonored for mentorship, peer development, and graduate preparation initiatives."
-  },
-  {
-    "objectID": "Awards.html#section-3",
-    "href": "Awards.html#section-3",
-    "title": "Awards & Honors",
-    "section": "2023",
-    "text": "2023\n\nBest Teaching Assistant Award — Department of Statistics & Actuarial Science, University of Ghana\nSelected as top-performing TA among 20+ departmental teaching assistants."
-  },
-  {
-    "objectID": "Awards.html#section-4",
-    "href": "Awards.html#section-4",
-    "title": "Awards & Honors",
-    "section": "2022",
-    "text": "2022\n\nHonor of Excellence and Dedication — University of Ghana Actuarial and Statistics Society\nRecognized for two years of leadership as Academic Committee President.\nMost Hardworking Committee Executive — University of Ghana Actuarial and Statistics Society\nFor pioneering the society’s peer-tutoring and professional development initiatives."
-  },
-  {
-    "objectID": "posts/news-title/index.html",
-    "href": "posts/news-title/index.html",
-    "title": "News item",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "About the news"
+    "text": "Spatiotemporal Patterns of Outbreak-Related Illnesses\n  Analyzed 50 years of U.S. outbreak data using Shiny dashboards and spatial statistics.\n\n\n  \n  Bayesian Beta-Carotene Supplementation Study\n  Analyzed nutrient interactions using a Bayesian mixed model framework.\n\n\n  \n  Dietary Sulfamerazine Study on Brown Trout\n  Modeling dose–response effects of dietary sulfamerazine on red blood cell counts in brown trout.\n\n\n  \n  Forecasting Lung Cancer Mortality\n  Compared time series models (SES, HDES, ARIMA) for lung cancer prediction in the U.S.\n\n\n  \n  PSA Determinants in Prostate Cancer\n  A regression-based clinical assessment of serum prostate-specific antigen (PSA) determinants in prostate cancer.\n\n\n  \n  Malaria Trend Analysis in Comoros\n  Modeling seasonal spikes in malaria using ARIMA modeling to inform timely response."
   },
   {
-    "objectID": "posts/news-title/index.html#summary",
-    "href": "posts/news-title/index.html#summary",
-    "title": "News item",
+    "objectID": "projects.html#health-epidemiology",
+    "href": "projects.html#health-epidemiology",
+    "title": "Projects",
     "section": "",
-    "text": "About the news"
+    "text": "Spatiotemporal Patterns of Outbreak-Related Illnesses\n  Analyzed 50 years of U.S. outbreak data using Shiny dashboards and spatial statistics.\n\n\n  \n  Bayesian Beta-Carotene Supplementation Study\n  Analyzed nutrient interactions using a Bayesian mixed model framework.\n\n\n  \n  Dietary Sulfamerazine Study on Brown Trout\n  Modeling dose–response effects of dietary sulfamerazine on red blood cell counts in brown trout.\n\n\n  \n  Forecasting Lung Cancer Mortality\n  Compared time series models (SES, HDES, ARIMA) for lung cancer prediction in the U.S.\n\n\n  \n  PSA Determinants in Prostate Cancer\n  A regression-based clinical assessment of serum prostate-specific antigen (PSA) determinants in prostate cancer.\n\n\n  \n  Malaria Trend Analysis in Comoros\n  Modeling seasonal spikes in malaria using ARIMA modeling to inform timely response."
   },
   {
-    "objectID": "posts/paper-title/index.html#abstract",
-    "href": "posts/paper-title/index.html#abstract",
-    "title": "Can quantum-mechanical description of physical reality be considered complete?",
-    "section": "Abstract",
-    "text": "Abstract\nIn a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete."
+    "objectID": "projects.html#education-society",
+    "href": "projects.html#education-society",
+    "title": "Projects",
+    "section": "Education & Society",
+    "text": "Education & Society\n\n\n  \n  Global Student-Teacher Ratio Modeling\n  Mixed-effects framework to study education-level class size disparities worldwide."
   },
   {
-    "objectID": "posts/paper-title/index.html#links",
-    "href": "posts/paper-title/index.html#links",
-    "title": "Can quantum-mechanical description of physical reality be considered complete?",
-    "section": "Links",
-    "text": "Links\nPublished paper"
+    "objectID": "projects.html#environmental-modeling",
+    "href": "projects.html#environmental-modeling",
+    "title": "Projects",
+    "section": "Environmental Modeling",
+    "text": "Environmental Modeling\n\n\n  \n  Ozone Concentration in Bernalillo, NM\n  Regression analysis of meteorological and seasonal ozone drivers in New Mexico."
+  },
+  {
+    "objectID": "posts/event-title/index.html",
+    "href": "posts/event-title/index.html",
+    "title": "Event item",
+    "section": "",
+    "text": "Back to top"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Emmanuel Kubuafor\nM.S. Candidate in Statistics\nDepartment of Mathematics and Statistics\nUniversity of New Mexico\n📍 Albuquerque, NM, USA\n📧 ekubuafor at unm dot edu 📧 ekubuafor28 at gmail dot com 🔗 LinkedIn\n🔗 GitHub"
+  },
+  {
+    "objectID": "contact.html#get-in-touch",
+    "href": "contact.html#get-in-touch",
+    "title": "Contact",
+    "section": "",
+    "text": "Emmanuel Kubuafor\nM.S. Candidate in Statistics\nDepartment of Mathematics and Statistics\nUniversity of New Mexico\n📍 Albuquerque, NM, USA\n📧 ekubuafor at unm dot edu 📧 ekubuafor28 at gmail dot com 🔗 LinkedIn\n🔗 GitHub"
   },
   {
     "objectID": "teaching.html",
@@ -154,53 +119,88 @@
     "text": "Advanced Linear Regression\n\n\n\n\n\nUniversity of Ghana, Department of Actuarial Science and Statistics\nTeaching Assistant\nSpring 2023\nFocused on theoretical and applied aspects of multiple regression, model diagnostics, and interaction effects."
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "posts/paper-title/index.html#abstract",
+    "href": "posts/paper-title/index.html#abstract",
+    "title": "Can quantum-mechanical description of physical reality be considered complete?",
+    "section": "Abstract",
+    "text": "Abstract\nIn a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete."
+  },
+  {
+    "objectID": "posts/paper-title/index.html#links",
+    "href": "posts/paper-title/index.html#links",
+    "title": "Can quantum-mechanical description of physical reality be considered complete?",
+    "section": "Links",
+    "text": "Links\nPublished paper"
+  },
+  {
+    "objectID": "posts/news-title/index.html",
+    "href": "posts/news-title/index.html",
+    "title": "News item",
     "section": "",
-    "text": "Emmanuel Kubuafor\nM.S. Candidate in Statistics\nDepartment of Mathematics and Statistics\nUniversity of New Mexico\n📍 Albuquerque, NM, USA\n📧 ekubuafor at unm dot edu 📧 ekubuafor28 at gmail dot com 🔗 LinkedIn\n🔗 GitHub"
+    "text": "About the news"
   },
   {
-    "objectID": "contact.html#get-in-touch",
-    "href": "contact.html#get-in-touch",
-    "title": "Contact",
+    "objectID": "posts/news-title/index.html#summary",
+    "href": "posts/news-title/index.html#summary",
+    "title": "News item",
     "section": "",
-    "text": "Emmanuel Kubuafor\nM.S. Candidate in Statistics\nDepartment of Mathematics and Statistics\nUniversity of New Mexico\n📍 Albuquerque, NM, USA\n📧 ekubuafor at unm dot edu 📧 ekubuafor28 at gmail dot com 🔗 LinkedIn\n🔗 GitHub"
+    "text": "About the news"
   },
   {
-    "objectID": "posts/event-title/index.html",
-    "href": "posts/event-title/index.html",
-    "title": "Event item",
+    "objectID": "Awards.html#section",
+    "href": "Awards.html#section",
+    "title": "Awards & Honors",
+    "section": "2026",
+    "text": "2026\n\nOutstanding Graduate Student in Teaching — University of New Mexico\nDepartmental recognition for excellence in undergraduate instruction.\nTeaching Statistical Thinking with GAISE Workshop Travel Award — NSF-Funded EAPOST Program\nSupport to attend a workshop on evidence-based statistics pedagogy.\nNISS Writing Workshop for Junior Researchers Travel Award — National Institute of Statistical Sciences\nSelected for a national scientific-writing workshop for early-career researchers.\nStatistics in Pharmaceuticals (SIP) Travel Scholarship — University of Connecticut\nTravel support to attend and present at the SIP conference.\nPharmaSUG Student Scholarship — Pharmaceutical Industry SAS® Users Group\nStudent award supporting participation in the PharmaSUG conference.\nStudent Research Grant — University of New Mexico\nFunded research dissemination at national meetings.\nSSPA Conference Grant — ASA Section for Statistical Programmers & Analysts\nTravel grant for the Joint Statistical Meetings.\nJSM Early Career Travel Award — American Statistical Association\nSupport to attend and present at the 2026 Joint Statistical Meetings in Boston, MA.\nAfrican American Conference Assistance Award — University of New Mexico\nTravel support to attend conferences."
+  },
+  {
+    "objectID": "Awards.html#section-1",
+    "href": "Awards.html#section-1",
+    "title": "Awards & Honors",
+    "section": "2025",
+    "text": "2025\n\nLester R. Curtin Award — American Statistical Association\nAwarded to a promising student in statistics within the government and public-health community.\nJSM Early Career Travel Award — American Statistical Association\nSupport to attend the 2025 Joint Statistical Meetings.\nSSPA Conference Grant — ASA Section for Statistical Programmers & Analysts\nTravel grant for JSM 2025.\nSymposium on Data Science and Statistics Travel Award — American Statistical Association\nTravel grant for SDSS 2025.\nDiversity Mentorship Program Award — American Statistical Association\nFunded participation in the ASA Diversity Mentorship Program\nStudent Research Grant — University of New Mexico\nSupport for original research and its dissemination.\nProfessional Development Grant — University of New Mexico\nSupported participation in national statistical training workshops.\nGraduate Community Mentoring Scholarship — University of New Mexico\nAwarded for academic promise and engagement in UNM’s graduate mentoring community\nSouth Central Topology IV Travel Award — Texas A&M University\nTravel support to participate in the South Central Topology conference.\nGolden Key International Honour Society — University of New Mexico\nRecognized for placement among the top 15% of UNM graduates for academic excellence."
+  },
+  {
+    "objectID": "Awards.html#section-2",
+    "href": "Awards.html#section-2",
+    "title": "Awards & Honors",
+    "section": "2024",
+    "text": "2024\n\nGraduate Scholarship of Teaching and Learning — University of New Mexico\nRecognized for excellence in pedagogical research and evidence-based teaching.\nProject for New Mexico Graduates of Color Scholarship — University of New Mexico\nHonored for mentorship, peer development, and graduate preparation initiatives."
+  },
+  {
+    "objectID": "Awards.html#section-3",
+    "href": "Awards.html#section-3",
+    "title": "Awards & Honors",
+    "section": "2023",
+    "text": "2023\n\nBest Teaching Assistant Award — Department of Statistics & Actuarial Science, University of Ghana\nSelected as top-performing TA among 20+ departmental teaching assistants."
+  },
+  {
+    "objectID": "Awards.html#section-4",
+    "href": "Awards.html#section-4",
+    "title": "Awards & Honors",
+    "section": "2022",
+    "text": "2022\n\nHonor of Excellence and Dedication — University of Ghana Actuarial and Statistics Society\nRecognized for two years of leadership as Academic Committee President.\nMost Hardworking Committee Executive — University of Ghana Actuarial and Statistics Society\nFor pioneering the society’s peer-tutoring and professional development initiatives."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
     "section": "",
-    "text": "Back to top"
+    "text": "Emmanuel Kubuafor\n    Department of  Biostatistics  |  University of Washington, Seattle\n    Find me on  Google Scholar · ORCID · LinkedIn · ResearchGate · Email"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Spatiotemporal Patterns of Outbreak-Related Illnesses\n  Analyzed 50 years of U.S. outbreak data using Shiny dashboards and spatial statistics.\n\n\n  \n  Bayesian Beta-Carotene Supplementation Study\n  Analyzed nutrient interactions using a Bayesian mixed model framework.\n\n\n  \n  Dietary Sulfamerazine Study on Brown Trout\n  Modeling dose–response effects of dietary sulfamerazine on red blood cell counts in brown trout.\n\n\n  \n  Forecasting Lung Cancer Mortality\n  Compared time series models (SES, HDES, ARIMA) for lung cancer prediction in the U.S.\n\n\n  \n  PSA Determinants in Prostate Cancer\n  A regression-based clinical assessment of serum prostate-specific antigen (PSA) determinants in prostate cancer.\n\n\n  \n  Malaria Trend Analysis in Comoros\n  Modeling seasonal spikes in malaria using ARIMA modeling to inform timely response."
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "",
+    "section": "About",
+    "text": "About\nI am a statistician and Ph.D. student in Biostatistics at the University of Washington. I completed my M.S. in Statistics at the University of New Mexico and my B.Sc. in Actuarial Science at the University of Ghana.\nMy research uses statistical methods to answer applied questions in health and population data, with an emphasis on work that is both methodologically sound and useful to the people making clinical and policy decisions.\nTeaching and mentoring matter to me as much as research. I teach and tutor students in quantitative coursework and mentor those from underrepresented backgrounds finding their footing in STEM. I am also actively involved with the American Statistical Association."
   },
   {
-    "objectID": "projects.html#health-epidemiology",
-    "href": "projects.html#health-epidemiology",
-    "title": "Projects",
-    "section": "",
-    "text": "Spatiotemporal Patterns of Outbreak-Related Illnesses\n  Analyzed 50 years of U.S. outbreak data using Shiny dashboards and spatial statistics.\n\n\n  \n  Bayesian Beta-Carotene Supplementation Study\n  Analyzed nutrient interactions using a Bayesian mixed model framework.\n\n\n  \n  Dietary Sulfamerazine Study on Brown Trout\n  Modeling dose–response effects of dietary sulfamerazine on red blood cell counts in brown trout.\n\n\n  \n  Forecasting Lung Cancer Mortality\n  Compared time series models (SES, HDES, ARIMA) for lung cancer prediction in the U.S.\n\n\n  \n  PSA Determinants in Prostate Cancer\n  A regression-based clinical assessment of serum prostate-specific antigen (PSA) determinants in prostate cancer.\n\n\n  \n  Malaria Trend Analysis in Comoros\n  Modeling seasonal spikes in malaria using ARIMA modeling to inform timely response."
-  },
-  {
-    "objectID": "projects.html#education-society",
-    "href": "projects.html#education-society",
-    "title": "Projects",
-    "section": "Education & Society",
-    "text": "Education & Society\n\n\n  \n  Global Student-Teacher Ratio Modeling\n  Mixed-effects framework to study education-level class size disparities worldwide."
-  },
-  {
-    "objectID": "projects.html#environmental-modeling",
-    "href": "projects.html#environmental-modeling",
-    "title": "Projects",
-    "section": "Environmental Modeling",
-    "text": "Environmental Modeling\n\n\n  \n  Ozone Concentration in Bernalillo, NM\n  Regression analysis of meteorological and seasonal ozone drivers in New Mexico."
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "",
+    "section": "Research interests",
+    "text": "Research interests\nMy work sits at the intersection of statistical methodology and applied health and population research. I am particularly interested in:\n\nSpatial statistics and spatial epidemiology\nSmall area estimation\nSurvival analysis\nBayesian hierarchical modeling\nStatistical methods for public and population health"
   },
   {
     "objectID": "people.html",

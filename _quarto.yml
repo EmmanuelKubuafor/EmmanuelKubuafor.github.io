@@ -44,7 +44,6 @@ website:
       - text: CV
         href: files/CV.pdf
         target: _blank
-
       - icon: github
         href: https://github.com/EmmanuelKubuafor
         target: _blank

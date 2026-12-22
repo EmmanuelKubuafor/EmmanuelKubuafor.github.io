@@ -11,8 +11,8 @@ page-layout: full
   <img class="wake-photo" src="files/images/pic4.png" alt="Emmanuel Kubuafor" />
   <div class="wake-text">
     <div class="wake-name">Emmanuel Kubuafor</div>
-    <p class="wake-affil"><strong>Department</strong>&nbsp;&nbsp;<a href="https://www.biostat.washington.edu/">Biostatistics</a>&nbsp;&nbsp;|&nbsp;&nbsp;<strong>University of Washington, Seattle</strong></p>
-    <p class="wake-findme"><strong>Find me on</strong>&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=BXzI-m8AAAAJ&hl=en" target="_blank">Google Scholar</a> · <a href="https://orcid.org/0009-0000-7315-4041" target="_blank">ORCID</a> · <a href="https://www.linkedin.com/in/emmanuel-kubuafor-gstat-93b355263/" target="_blank">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Emmanuel-Kubuafor-2" target="_blank">ResearchGate</a> · <a href="mailto:ekubuafor28@gmail.com">Email</a></p>
+    <p class="wake-affil"><strong>Department of</strong>&nbsp;&nbsp;<a href="https://www.biostat.washington.edu/">Biostatistics</a>&nbsp;&nbsp;|&nbsp;&nbsp;<strong>University of Washington, Seattle</strong></p>
+    <p class="wake-findme"><strong>Find me on</strong>&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=BXzI-m8AAAAJ&hl=en" target="_blank">Google Scholar</a> · <a href="https://orcid.org/0009-0000-7315-4041" target="_blank">ORCID</a> · <a href="https://www.linkedin.com/in/emmanuel-kubuafor-93b355263/" target="_blank">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Emmanuel-Kubuafor-2" target="_blank">ResearchGate</a> · <a href="mailto:ekubuafor28@gmail.com">Email</a></p>
   </div>
 </div>
 ```
@@ -25,10 +25,12 @@ My research uses statistical methods to answer applied questions in health and p
 
 Teaching and mentoring matter to me as much as research. I teach and tutor students in quantitative coursework and mentor those from underrepresented backgrounds finding their footing in STEM. I am also actively involved with the [American Statistical Association](https://www.amstat.org).
 
-## Explore the site
+## Research interests
 
-- [Research and publications](publications.qmd)
-- [Academic projects](projects.qmd)
-- [Teaching](teaching.qmd)
-- [Awards and honors](Awards.qmd)
-- [Featured posts](posts.qmd)
+My work sits at the intersection of statistical methodology and applied health and population research. I am particularly interested in:
+
+- Spatial statistics and spatial epidemiology
+- Small area estimation
+- Survival analysis
+- Bayesian hierarchical modeling
+- Statistical methods for public and population health

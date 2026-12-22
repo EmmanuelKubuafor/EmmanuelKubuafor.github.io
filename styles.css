@@ -598,53 +598,146 @@ main a:hover,
 
 }
 /* =========================================================
-   FINAL NAVBAR SPACING FIX
+   FINAL NAVBAR ALIGNMENT — CV AND ICONS
    ========================================================= */
 
 @media (min-width: 992px) {
 
-  /* Keep right-side navigation items together */
-  .navbar .navbar-nav.navbar-nav-scroll.ms-auto,
-  .navbar .navbar-nav.ms-auto {
+  /* Left navigation */
+  #navbarCollapse > .navbar-nav.me-auto {
+    margin-right: auto !important;
+  }
+
+  /* Right navigation */
+  #navbarCollapse > .navbar-nav.ms-auto {
     display: flex !important;
     flex-direction: row !important;
     align-items: center !important;
     justify-content: flex-end !important;
-    flex-grow: 0 !important;
+    flex: 0 0 auto !important;
     width: auto !important;
     gap: 8px !important;
     margin-left: auto !important;
     margin-right: 0 !important;
+    padding: 0 !important;
   }
 
-  /* Prevent CV and icon containers from stretching */
-  .navbar .navbar-nav.ms-auto > li {
+  /* Prevent individual items from stretching */
+  #navbarCollapse > .navbar-nav.ms-auto > .nav-item {
     flex: 0 0 auto !important;
     width: auto !important;
     margin: 0 !important;
     padding: 0 !important;
   }
 
-  /* Consistent link spacing */
-  .navbar .navbar-nav.ms-auto .nav-link {
+  /* CV text link */
+  #navbarCollapse .ms-auto > .nav-item:not(.compact) > .nav-link {
     width: auto !important;
     min-width: 0 !important;
-    padding: 0 8px !important;
+    padding: 0 6px !important;
   }
 
-  /* Align dark mode and reader mode */
+  /* GitHub and RPubs icons */
+  #navbarCollapse .ms-auto > .nav-item.compact > .nav-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 30px !important;
+    min-width: 30px !important;
+    height: 36px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Remove empty text elements from icon links */
+  #navbarCollapse .nav-item.compact .menu-text:empty {
+    display: none !important;
+  }
+
+  /* Dark mode and reader mode */
   .navbar .quarto-navbar-tools {
+    display: flex !important;
+    align-items: center !important;
     flex: 0 0 auto !important;
     gap: 8px !important;
     margin-left: 8px !important;
+    padding: 0 !important;
   }
 }
 
-/* Remove unwanted underline from theme toggle */
-.navbar .quarto-color-scheme-toggle,
-.navbar .quarto-color-scheme-toggle:hover,
-.navbar .quarto-color-scheme-toggle::before {
+/* Remove unwanted theme toggle underline */
+.navbar .quarto-navigation-tool,
+.navbar .quarto-navigation-tool:hover,
+.navbar .quarto-navigation-tool:focus,
+.navbar .quarto-navigation-tool::before {
   text-decoration: none !important;
   border-bottom: none !important;
   box-shadow: none !important;
 }
+
+/* =========================================================
+   RIGHT NAVBAR — EXPLICIT GRID POSITIONING
+   ========================================================= */
+
+@media (min-width: 992px) {
+
+  #navbarCollapse > ul.navbar-nav.ms-auto {
+    display: grid !important;
+    grid-template-columns: max-content 30px 30px !important;
+    grid-template-rows: 36px !important;
+    align-items: center !important;
+    justify-content: end !important;
+    column-gap: 8px !important;
+    width: max-content !important;
+    min-width: 0 !important;
+    flex: none !important;
+    margin: 0 0 0 auto !important;
+    padding: 0 !important;
+  }
+
+  /* Explicitly position all three items in the same row */
+
+  #navbarCollapse > ul.ms-auto > li:nth-child(1) {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+
+  #navbarCollapse > ul.ms-auto > li:nth-child(2) {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+
+  #navbarCollapse > ul.ms-auto > li:nth-child(3) {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+  }
+
+  #navbarCollapse > ul.ms-auto > li {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    align-self: center !important;
+    position: static !important;
+    height: 36px !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #navbarCollapse > ul.ms-auto > li > a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 36px !important;
+    width: auto !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+  }
+
+  #navbarCollapse > ul.ms-auto > li.compact .menu-text {
+    display: none !important;
+  }
+}
+
